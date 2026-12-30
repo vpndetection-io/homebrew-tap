@@ -2,7 +2,7 @@
 class Vpndetection < Formula
   desc "Official CLI for the VPNDetection API"
   homepage "https://vpndetection.io"
-  version "2.5.0"
+  version "2.6.0"
   license "MIT"
 
   on_macos do
@@ -11,23 +11,23 @@ class Vpndetection < Formula
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/vpndetection-io/cli/releases/download/v2.5.0/vpndetection_2.5.0_darwin_arm64.tar.gz"
-      sha256 "7b3c5be0e43e7ad9331f5c3acf1f58a10ae60eab8e800d30dfcdfc1fa4f1979c"
+      url "https://github.com/vpndetection-io/cli/releases/download/v2.6.0/vpndetection_2.6.0_darwin_arm64.tar.gz"
+      sha256 "3e30232115cc8dda61146f741e03d3aa2bbc803f85c51cf7ea8c0578f381a3db"
     end
     on_intel do
-      url "https://github.com/vpndetection-io/cli/releases/download/v2.5.0/vpndetection_2.5.0_darwin_amd64.tar.gz"
-      sha256 "9bca142e866be2b4dbf4d4ee4c06023ca9baf304a328fb1d22afca050d9fe588"
+      url "https://github.com/vpndetection-io/cli/releases/download/v2.6.0/vpndetection_2.6.0_darwin_amd64.tar.gz"
+      sha256 "c6bfc05bb70c6353d8bc83ebb5b163f3847d9d9b5db97e6116966d2414273dfa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vpndetection-io/cli/releases/download/v2.5.0/vpndetection_2.5.0_linux_arm64.tar.gz"
-      sha256 "ed060c7715a19508e1371bb905c83b19f1008abd9b8e46cd34bff8fc9c526187"
+      url "https://github.com/vpndetection-io/cli/releases/download/v2.6.0/vpndetection_2.6.0_linux_arm64.tar.gz"
+      sha256 "6110d270b16c2138b530dd2cc2aa17dc8cb63d82597a913bdfad642cde087b90"
     end
     on_intel do
-      url "https://github.com/vpndetection-io/cli/releases/download/v2.5.0/vpndetection_2.5.0_linux_amd64.tar.gz"
-      sha256 "04c8a871fcc9bc53c79273182134a8f2a5041a1ab91fc22b116fb8063acdb8af"
+      url "https://github.com/vpndetection-io/cli/releases/download/v2.6.0/vpndetection_2.6.0_linux_amd64.tar.gz"
+      sha256 "16c3fadae62471a82bea8face4cff58d62408277e41a00318abac9735b2f9172"
     end
   end
 
